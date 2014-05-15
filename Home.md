@@ -14,6 +14,7 @@ Supported Systems | ALARM Package
 [[Pogoplug E02]] | uboot-pogo-e02
 Seagate [[DockStar]] | uboot-dockstar
 Seagate [[GoFlex Home]] | uboot-goflexhome
+Seagate [[GoFlex Net]] | uboot-goflexnet
 
 ### Installation
 The packages listed above for each system can be installed on a running Arch Linux ARM installation via pacman. The installation will prompt to flash to NAND or not. If accepted, the MAC address for the system will be retrieved from the current U-Boot environment, the NAND space for U-Boot and the environment (0x0-0x80000, 0xc0000-0xe0000) will be erased, the new U-Boot image and corresponding environment flashed, and the original MAC address set via fw_setenv.
