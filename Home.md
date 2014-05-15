@@ -1,5 +1,7 @@
 ## Arch Linux ARM U-Boot for ARMv5 Marvell Kirkwood Platforms
-This repository contains the modifications and additions for the distributed version of U-Boot for Marvell Kirkwood platforms supported by Arch Linux ARM. Branches exist for the work in progress for individual systems prior to merging into the release branch.
+This repository contains the modifications and additions for the distributed version of U-Boot for Marvell Kirkwood platforms supported by Arch Linux ARM.
+
+The head of this git repository is the current release branch, tagged per release. Branches exist for the work in progress for individual systems prior to merging into the release branch. The PKGBUILDs branch contains packages to build the current individual WIP branches, while the [uboot-kirkwood](https://github.com/archlinuxarm/PKGBUILDs/tree/master/alarm/uboot-kirkwood) package contains the release version available for installation.
 
 The primary changes include:
 * Unified environment between all platforms
