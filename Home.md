@@ -9,10 +9,13 @@ The primary changes include:
 * Support for both zImage+dtb and uImage booting
 * Boot script support via a /boot/uEnv.txt
 
-### Supported Systems:
-* Seagate [[GoFlex Home]]
-* Seagate [[DockStar]]
-* Marvell [[OpenRD]]
+Supported Systems | ALARM Package
+------------------|--------------
+Seagate [[DockStar]] | uboot-dockstar
+Seagate [[GoFlex Home]] | uboot-goflexhome
+
+### Installation
+The packages listed above for each system can be installed on a running Arch Linux ARM installation via pacman. The installation will prompt to flash to NAND or not. If accepted, the MAC address for the system will be retrieved from the current U-Boot environment, the NAND space for U-Boot and the environment (0x0-0x80000, 0xc0000-0xe0000) will be erased, the new U-Boot image and corresponding environment flashed, and the original MAC address set via fw_setenv.
 
 ### uEnv.txt
 This is a plain text file located in the /boot folder of the root filesystem, which contains U-Boot variable assignments. Usage of this file is preferred to editing the environment via serial or fw_setenv.
