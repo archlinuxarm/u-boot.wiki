@@ -11,7 +11,7 @@ The primary changes include:
 
 Supported Systems | ALARM Package
 ------------------|--------------
-[[Pogoplug E02]] | uboot-pogo-e02
+[[Pogoplug E02]] | uboot-pogo_e02
 Seagate [[DockStar]] | uboot-dockstar
 Seagate [[GoFlex Home]] | uboot-goflexhome
 Seagate [[GoFlex Net]] | uboot-goflexnet
